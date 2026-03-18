@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sweet Delight Bakery</title> 
+        <!-- icon kink -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <!-- Google fonts -->   
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+        <!--  -->
+        
+
+        <!-- Tailwind -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <!-- TAILWIND CUSTOM CSS -->
+         <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #8f4814;
+        --color-btn: #000000;
+        --font-grotesk: "Space Grotesk", sans-serif;
+      }
+    </style>
+    </head>
+        <body class="font-grotesk">
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="flex items-center justify-between bg-amber-50 px-6">
+            <div class="text-center w-20"> <img src="assets/delight.png" alt=""></div>
+
+            <ul class="hidden md:flex justify-between items-center gap-4">
+                <li class="hover:text-orange-400"><a href="#">Home</a></li>
+                <li class="hover:text-orange-400"><a href="#">About Us</a></li>
+                <li class="hover:text-orange-400"><a href="#">Menu</a></li>`
+                <li class="hover:text-orange-400"><a href="#">Gallery</a></li>
+                <li class="hover:text-orange-400"><a href="#">Contact</a></li>
+            </ul>
+
+            <a href="#" class="rounded-full bg-primary hover:bg-orange-500 text-white px-6 py-2 hidden md:flex">Order Now</a>
+
+            <!-- HAMBURGER MENU -->
+             <div class="md:hidden cursor-pointer" id="hamburger">
+                 <i class="fa-solid fa-bars"></i>
+             </div>
+
+            </nav>
+            <!-- MOBILEMENU -->
+            <div id="mobilemenu" class="hidden bg-primary px-3 py-4 text-center">
+                <ul class="mb-6">
+                    <li class="hover:text-orange-400"><a href="#">Home</a></li>
+                    <li class="hover:text-orange-400"><a href="#">About Us</a></li>
+                    <li class="hover:text-orange-400"><a href="#">Menu</a></li>
+                    <li class="hover:text-orange-400"><a href="#">Gallery</a></li>
+                    <li class="hover:text-orange-400"><a href="#">Contact</a></li>
+                </ul>
+
+                <a href="#" class="rounded-full bg-btn text-white px-6 py-2 ">Order Now</a>
+            </div>
+    </header>
+    <!-- Body -->
+    <main>
+        <!-- HERO -->
+        <section>
+            <div class="w-full h-96 mb-10" style="background-image: url(bakery.avif); background-repeat: no-repeat; background-size: cover; background-position: center;">
+                <div class="bg-black/50 h-full"> 
+                    <div class="text-white flex flex-col items-center justify-center  py-20 space-y-6  ">
+                        <h4 class="sm:text-2xl md:text-4xl lg:text-6xl"> Welcome to</h4>
+                        <h2 class="text-2xl md:text-4xl lg:text-5xl"> Sweet Delight Bakery</h2>
+                        <h4 class="text-2xl font-sheriff"> Freshly Baked with love </h4>
+                        <a href="#" class="rounded-full bg-primary hover:bg-orange-500 text-white px-6 py-2">Explore Our Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SPECIALTY -->
+        <section class="bg-amber-50">
+            <div class="w-full">
+                <div>
+                    <h4 class=" text-center text-xl md:text-3xl lg:text-4xl mb-8"> Our Specialities</h4>
+                </div>
+                <div class="flex flex-col items-center justify-center gap-y-16 mb-12 md:flex-row gap-x-8 p-4">
+                    <div class=" rounded-lg bg-white shadow-xl/30 hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+                        <img src="cupcake.avif" alt="" class="h-52 w-72">
+                        <p class="text-center text-gray-700 font-medium"> Cupcake</p>
+                    </div>
+                    <div class="rounded-lg bg-white shadow-xl/30 hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+                        <img src="cakes.jpg" alt="" class="h-52 w-72">
+                        <p class="text-center text-gray-700 font-medium "> Cake</p>
+                    </div>
+                    <div class=" rounded-lg bg-white shadow-xl/30 hover:shadow-2xl hover:-translate-y-2 transition duration-300 ">
+                        <img src="pasteries.avif" alt="" class="h-52 w-72">
+                        <p class="text-center text-gray-700 font-medium"> pasteries</p>
+                    </div>
+                </div>
+            </div>
+
+           
+        </section>
+            <!-- About  -->
+        <section>
+            <div class=" p-6 ">
+                <div>
+                    <h4 class="text-center text-xl md:text-3xl lg:text-4xl "> About our Bakery</h4>
+                </div>
+
+                <div class=""></div>
+                <div class="flex flex-col items-center justify-center p-4 ">
+                    <div>
+                        <img src="baker.avif" alt="" class="rounded-xl" w-96 md:w-full ">
+                    </div>
+
+                    <div class="pt-10 space-y-2   text-center  h-52">
+                        <h4 class="text-gray-700 text-base md:text-lg leading-relaxed  "> Baked with Passion</h4>
+                        <p class="text-gray-700 text-base md:text-lg leading-relaxed "> We use the finest ingridients to create delicious treats that warm the hearts.<br> Visit us and aste the difference!</p>
+                        <a class="bg-primary text-white p-2 items-center justify-center cursor-pointer " href="#">Learn more</a>
+                    </div>
+                
+                </div>
+
+            </div>
+        </section>
+
+                    <!-- favourites  -->
+        <section class="bg-amber-50">
+            <div>
+                <h4 class=" text-center text-xl md:text-3xl lg:text-4xl  mb-4"> Customer Favourites</h4>
+            </div>
+            <div class="flex flex-col items-center justify-center gap-y-16 mb-10 md:flex-row gap-x-8 p-4 ">
+                <div class=" rounded-lg shadow-xl/30 bg-white hover:-translate-y-2 transition duration-300">
+                    <img src="chocolatecake.avif" alt="" class="h-52 w-72">
+                    <p class="text-center text-gray-700 font-medium"> Chocolate Dream Cake</p>
+                </div>
+                <div class="rounded-lg shadow-xl/30 bg-white hover:-translate-y-2 transition duration-300">
+                    <img src="ccupcake.jpg" alt="" class="h-52 w-72">
+                    <p class="text-center text-gray-700 font-medium"> Berry Bliss Cupcake</p>
+                </div>
+                <div class=" rounded-lg shadow-xl/30 bg-white hover:-translate-y-2 transition duration-300">
+                    <img src="flacky.avif" alt="" class="h-52 w-72">
+                    <p class="text-center text-gray-700 font-medium"> flacky croisants</p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <section>
+                <div class=" ">
+                    <div class=" py-8 bg-primary w-full flex justify-around items-center text-center"> 
+                        <div class=" ">
+                            <h4 class="text-xl md:text-3xl lg:text-4xl font-Tangerine text-white "> Visit Us Today!</h4>
+                            
+                            <h2 class="text-xl md:text-2xl lg:text-3xl text-white">123 Lane Lekki Lagos.</h2>
+                            <h2 class="text-xl md:text-2xl lg:text-3xl text-white">Open Mon-Sat 7AM-8PM</h2>
+                            <h4 class="text-xl md:text-2xl lg:text-3xl font-sheriff text-white">   Sun 12PM-8PM</h4>
+                            <h4 class="text-xl md:text-2xl lg:text-3xl text-center text-white">Contact Us</h4> 
+                            <div class="text-xl md:text-2xl lg:text-3xl  flex  items-center justify-center space-x-4 ">
+                                <i class="fa-brands fa-instagram hover:text-orange-400 cursor-pointer"></i>
+                                <i class="fa-brands fa-facebook hover:text-orange-400 cursor-pointer"></i>
+                                <i class="fa-brands fa-youtube hover:text-orange-400 cursor-pointer"></i>
+                                <i class="fa-brands fa-whatsapp hover:text-orange-400 cursor-pointer"></i>
+                                <i class="fa-brands fa-x-twitter hover:text-orange-400 cursor-pointer"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-primary ">
+                    <p class="text-center text-xl md:text-2xl lg:text-3xl text-white"> Powered by Agbaakinloaded & 2026</p>
+                </div>
+            </section>
+        </footer>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
